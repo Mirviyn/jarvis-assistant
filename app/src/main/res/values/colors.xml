@@ -1,0 +1,12 @@
+<resources>
+    <color name="background_dark">#05070D</color>
+    <color name="surface_dark">#0D1526</color>
+    <color name="surface_elevated">#132038</color>
+    <color name="arc_blue">#00C8FF</color>
+    <color name="arc_blue_deep">#0066FF</color>
+    <color name="text_primary">#EAF4FF</color>
+    <color name="text_secondary">#8FA8C8</color>
+    <color name="divider">#1A2C4E</color>
+    <color name="error_red">#FF5566</color>
+    <color name="success_green">#33DD88</color>
+</resources>

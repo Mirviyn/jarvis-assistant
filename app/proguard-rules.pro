@@ -1,0 +1,2 @@
+-dontwarn com.alphacephei.**
+-keep class com.sun.jna.** { *; }

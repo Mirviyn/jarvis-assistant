@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Джарвис</string>
+    <string name="accessibility_description">Служба доступности позволяет Джарвису управлять Телеграмом и другими приложениями по вашей голосовой команде.</string>
+</resources>
